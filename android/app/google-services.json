@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "156665160538",
+    "project_id": "kissan-8a614",
+    "storage_bucket": "kissan-8a614.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:156665160538:android:b2859629db5dcd8d444963",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBiicUBjqiFUFF67qXiAwisGxFF1lHlNMY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
